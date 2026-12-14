@@ -1,3 +1,4 @@
+# Loaf crown redo entrypoint.
 import os
 import shutil
 import struct
@@ -32,7 +33,7 @@ def main():
     os.makedirs(target_dir, exist_ok=True)
     target = os.path.join(target_dir, "entry.png")
     shutil.copyfile(SOURCE, target)
-    print(target)
+    print(target, os.path.getsize(target))
 
 
 if __name__ == "__main__":
